@@ -146,7 +146,12 @@ class VoicePlugin(private val activity: Activity) : Plugin(activity) {
             invoke.reject("Text-to-speech is not ready")
             return
         }
-        t.language = Locale.forLanguageTag(args.lang)
+        var loc = Locale.forLanguageTag(args.lang)
+        if (args.lang.startsWith("ar") && t.isLanguageAvailable(loc) < TextToSpeech.LANG_AVAILABLE) {
+            val sa = Locale.forLanguageTag("ar-SA")
+            loc = if (t.isLanguageAvailable(sa) >= TextToSpeech.LANG_AVAILABLE) sa else Locale.forLanguageTag("ar")
+        }
+        t.language = loc
         val id = UUID.randomUUID().toString()
         speaking[id] = invoke
         t.speak(args.text, TextToSpeech.QUEUE_ADD, null, id)

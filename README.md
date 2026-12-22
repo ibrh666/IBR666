@@ -1,3 +1,32 @@
+# IBR666 — Ultron Arabic Edition (النسخة العربية)
+
+> **مساعد ذكاء اصطناعي صوتي وتفاعلي للأندرويد يدعم اللغة العربية (`ar-IQ` / `ar-SA`)** — مبني على مشروع [OpenUltron](https://github.com/codeWithNitish01/OpenUltron).
+
+### 📥 تحميل التطبيق للأندرويد (APK)
+يمكنك تحميل أحدث نسخة عربية جاهزة للتثبيت مباشرة من قسم **[Releases](https://github.com/ibrh666/IBR666/releases)** (`Ultron-Arabic-debug.apk`).
+
+---
+
+### 🧱 الأساسات التي بُني عليها المشروع (Foundations & Architecture)
+* **النواة الأساسية:** مبني على مشروع **OpenUltron** (المبني على **Stanford OpenJarvis**).
+* **تطبيق الأندرويد:** مبني بإطار **Tauri 2 (Rust + Android WebView)** مع إضافات **Kotlin** أصلية للنظام:
+  * `VoicePlugin.kt`: للتعرّف على الصوت (`SpeechRecognizer`) والنطق العربي (`TextToSpeech`) مع تراجع تلقائي (`ar-IQ` ← `ar-SA` ← `ar`).
+  * `BrainPlugin.kt`: لتشغيل الذكاء الاصطناعي محلياً أو عبر السحابة.
+  * `CommandPlugin.kt` و `PilotService.kt`: لتنفيذ الأوامر الفورية والتحكم بالشاشة عبر خدمة إمكانية الوصول (Accessibility).
+* **الواجهة الأمامية (Frontend):** **React + TypeScript + Vite + Tailwind CSS** مع كرة تفاعلية ثلاثية الأبعاد (WebGL Neural Orb).
+* **الذكاء الاصطناعي:** يدعم مفاتيح السحابة المجانية (**Google Gemini**، **NVIDIA Nemotron**، **OpenRouter**) أو التشغيل أوفلاين على الهاتف عبر **Google Gemma 4 E2B**.
+
+---
+
+### 💾 مساحة التخزين المطلوبة (Storage Requirements)
+| الوضع | المساحة المطلوبة | ملاحظات |
+|---|---|---|
+| **ملف التثبيت (APK)** | **~154 MB** | نسخة Universal Debug تدعم جميع معماريات الهواتف الحديثة |
+| **بعد التثبيت (الوضع السحابي API)** | **~250 – 350 MB** | خفيف جداً على البطارية والرامات (يعمل بـ 4 GB RAM فأكثر) |
+| **الوضع الأوفلاين بالكامل (Gemma 4 E2B)** | **3.5 – 4 GB** مساحة فارغة | حجم النموذج وحده ~2.5 GB، ويُنصح بـ 6 GB RAM فأكثر |
+
+---
+
 <div align="center">
 
 <img src="assets/ultron-banner.png" alt="Open Ultron: the glowing red neural orb next to the word ULTRON" width="820">
