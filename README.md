@@ -3,7 +3,8 @@
 > **مساعد ذكاء اصطناعي صوتي وتفاعلي للأندرويد يدعم اللغة العربية (`ar-IQ` / `ar-SA`)** — مبني على مشروع [OpenUltron](https://github.com/codeWithNitish01/OpenUltron).
 
 ### 📥 تحميل التطبيق للأندرويد (APK)
-يمكنك تحميل أحدث نسخة عربية جاهزة للتثبيت مباشرة من قسم **[Releases](https://github.com/ibrh666/IBR666/releases)** (`Ultron-Arabic-debug.apk`).
+* **تحميل مباشر (47 MB):** [Ultron-Arabic-arm64.apk](https://github.com/ibrh666/IBR666/raw/main/releases/Ultron-Arabic-arm64.apk)
+* **مجلد الإصدارات:** [releases/Ultron-Arabic-arm64.apk](https://github.com/ibrh666/IBR666/blob/main/releases/Ultron-Arabic-arm64.apk)
 
 ---
 
@@ -21,8 +22,8 @@
 ### 💾 مساحة التخزين المطلوبة (Storage Requirements)
 | الوضع | المساحة المطلوبة | ملاحظات |
 |---|---|---|
-| **ملف التثبيت (APK)** | **~154 MB** | نسخة Universal Debug تدعم جميع معماريات الهواتف الحديثة |
-| **بعد التثبيت (الوضع السحابي API)** | **~250 – 350 MB** | خفيف جداً على البطارية والرامات (يعمل بـ 4 GB RAM فأكثر) |
+| **ملف التثبيت (APK)** | **~47 MB** | نسخة `arm64` مضغوطة تدعم الهواتف الحديثة |
+| **بعد التثبيت (الوضع السحابي API)** | **~150 – 200 MB** | خفيف جداً على البطارية والرامات (يعمل بـ 4 GB RAM فأكثر) |
 | **الوضع الأوفلاين بالكامل (Gemma 4 E2B)** | **3.5 – 4 GB** مساحة فارغة | حجم النموذج وحده ~2.5 GB، ويُنصح بـ 6 GB RAM فأكثر |
 
 ---
